@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 70" width="350" height="70">
+    <defs>
+        <style>
+            @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;800&amp;display=swap');
+            .text-bold { font-family: 'Outfit', sans-serif; font-weight: 800; font-size: 38px; fill: #ffffff; }
+            .text-light { font-family: 'Outfit', sans-serif; font-weight: 300; font-size: 38px; fill: #aaaaaa; }
+            .icon { fill: #ffffff; }
+            .icon-accent { fill: #ffffff; opacity: 0.6; }
+        </style>
+    </defs>
+    <g transform="translate(10, 10)">
+        <path class="icon" d="M 25,0 C 25,20 20,25 0,25 C 20,25 25,30 25,50 C 25,30 30,25 50,25 C 30,25 25,20 25,0 Z" />
+        <path class="icon-accent" d="M 40,5 C 40,12 37,15 30,15 C 37,15 40,18 40,25 C 40,18 43,15 50,15 C 43,15 40,12 40,5 Z" />
+    </g>
+    <text x="75" y="47">
+        <tspan class="text-bold">ABHIMO</tspan><tspan class="text-light">-GPT</tspan>
+    </text>
+</svg>
